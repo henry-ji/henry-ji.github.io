@@ -7,4 +7,5 @@ Allow: /about/
 Disallow: /vendors/
 Disallow: /css/
 Disallow: /fancybox/
-Sitemap: https://henry.cn.eu.org/sitemap.xml
+Sitemap: https://blog.henry.cn.eu.org/sitemap.xml
+Sitemap: https://henry.cn.eu.org/sitemap-blog.xml
